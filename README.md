@@ -171,4 +171,3 @@ Resets the environment to a starting state.
 Accepts and executes the action of the current `agent_selection` in the environment.
 
 Automatically switches control to the next agent.
-# CS272pa2
